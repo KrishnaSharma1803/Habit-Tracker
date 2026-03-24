@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 128" fill="none">
+  <defs>
+    <linearGradient id="vela-node" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#355589"/>
+      <stop offset="1" stop-color="#6E73C8"/>
+    </linearGradient>
+    <linearGradient id="vela-star" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D8B7FF"/>
+      <stop offset="1" stop-color="#7D45C9"/>
+    </linearGradient>
+    <linearGradient id="vela-text" x1="112" y1="10" x2="285" y2="110">
+      <stop offset="0" stop-color="#16205F"/>
+      <stop offset="1" stop-color="#090E35"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(8 12)">
+    <path d="M28 16L56 72L104 18" stroke="url(#vela-node)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M56 16L68 72L104 46" stroke="url(#vela-node)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 16L68 72L56 104" stroke="url(#vela-node)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M56 16L104 18" stroke="url(#vela-node)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M28 16L68 72L104 46" stroke="url(#vela-node)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+    <circle cx="28" cy="16" r="8" fill="url(#vela-node)"/>
+    <circle cx="56" cy="16" r="8" fill="url(#vela-node)"/>
+    <circle cx="56" cy="72" r="8" fill="url(#vela-node)"/>
+    <circle cx="68" cy="72" r="8" fill="url(#vela-node)"/>
+    <circle cx="104" cy="46" r="8" fill="url(#vela-node)"/>
+    <circle cx="56" cy="104" r="8" fill="url(#vela-node)"/>
+    <path d="M111 0L117 14L131 20L117 26L111 40L105 26L91 20L105 14L111 0Z" fill="url(#vela-star)"/>
+  </g>
+
+  <path d="M141 40H171L196 103L221 40H250L208 118H184L141 40Z" fill="url(#vela-text)"/>
+  <path d="M266 40C293 40 312 55 312 82V89H254C257 100 267 107 282 107C292 107 301 104 309 97L321 114C309 123 295 128 278 128C243 128 220 106 220 75C220 44 243 22 274 22C303 22 324 42 324 76C324 79 323 84 323 89H254C258 100 267 106 282 106C294 106 303 102 311 95L323 112C312 123 297 128 279 128C242 128 220 107 220 75C220 45 241 22 274 22C305 22 327 44 327 77V82H253C256 94 267 101 282 101C292 101 301 98 309 91L321 108C311 119 296 124 278 124C242 124 219 103 219 75C219 46 241 24 274 24C304 24 324 44 324 77V82H253C256 95 268 102 284 102C296 102 305 98 313 91L325 108C314 120 298 126 279 126C244 126 222 105 222 75C222 46 244 24 274 24C303 24 323 44 323 76V77H288C288 64 282 57 272 57C261 57 255 64 253 77H312C311 53 296 40 266 40Z" fill="url(#vela-text)"/>
+  <path d="M346 10H377V118H346V10Z" fill="url(#vela-text)"/>
+  <path d="M390 70C390 43 410 22 442 22C473 22 491 41 491 72V118H463V108C456 116 446 122 432 122C411 122 396 109 396 90C396 70 410 60 437 60H462C461 48 454 42 440 42C429 42 418 46 410 53L399 33C411 25 427 22 444 22C475 22 493 37 493 69V118H464V107C457 116 447 122 431 122C407 122 390 108 390 90C390 71 404 61 436 61H462C462 49 455 43 440 43C429 43 418 47 410 54L399 34C411 26 427 22 444 22C475 22 493 37 493 69V118H464V106C457 115 447 120 433 120C412 120 398 108 398 90C398 71 412 62 438 62H462V60C462 49 455 42 440 42C429 42 418 46 410 53L399 33C411 25 427 22 444 22C474 22 491 37 491 69V118H462V108C456 116 446 122 432 122C411 122 390 109 390 90C390 70 404 60 431 60H462V58C462 48 455 42 442 42C430 42 419 47 410 55L390 70Z" fill="url(#vela-text)" opacity=".95"/>
+</svg>
